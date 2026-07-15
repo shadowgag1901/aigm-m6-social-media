@@ -1,0 +1,50 @@
+body {
+  background: #1e1e2f;
+  font-family: "Baloo Tamma 2", cursive;
+}
+
+/* Section background */
+#social-media {
+  background: #313552;
+}
+
+/* Heading style */
+.s-heading {
+  font-family: "Roboto Slab", serif;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+/* Social link cards */
+.social-link {
+  border: 2px solid #f2a900;
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin-right: 18px;
+  background: transparent;
+  text-align: left;
+}
+
+.social-link:hover {
+  background: rgba(242, 169, 0, 0.1);
+}
+
+/* Text inside the buttons */
+.social-link h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Icons */
+.social-link i {
+  font-size: 22px;
+}
+
+/* Email button filled */
+.social-link.bg-warning {
+  border: 2px solid #f2a900;
+}
+
+.social-link.bg-warning:hover {
+  background: #e0a800 !important;
+}
